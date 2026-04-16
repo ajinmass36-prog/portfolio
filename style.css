@@ -1,0 +1,61 @@
+.project:hover {
+  transform: scale(1.05);
+  transition: 0.3s;
+}
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #0f172a;
+  color: white;
+}
+
+/* Header */
+header {
+  text-align: center;
+  padding: 40px;
+  background: linear-gradient(to right, #06b6d4, #3b82f6);
+}
+
+/* Sections */
+section {
+  padding: 40px;
+  text-align: center;
+}
+
+/* Skills */
+ul {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #1e293b;
+  padding: 10px 20px;
+  border-radius: 10px;
+}
+
+/* Button */
+button {
+  padding: 12px 25px;
+  background: #06b6d4;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Card style (for projects) */
+.project {
+  background: #1e293b;
+  margin: 10px auto;
+  padding: 20px;
+  width: 250px;
+  border-radius: 15px;
+}
+@media (max-width: 600px) {
+  ul {
+    flex-direction: column;
+  }
+}
